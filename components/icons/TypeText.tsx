@@ -1,0 +1,14 @@
+import React from 'react'
+
+const TypeText = () => {
+  return (
+ <svg width="24" height="24" viewBox="0 0 24 24" fill="none" className='text-[var(--color-Icons-secondary)]' xmlns="http://www.w3.org/2000/svg">
+<path d="M7.78313 3H16.2178C19.1659 3 21 5.08022 21 8.02638V15.9736C21 18.9188 19.1659 21 16.2169 21H7.78313C4.83503 21 3 18.9188 3 15.9736V8.02638C3 5.08022 4.84378 3 7.78313 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.29297 9.58499V8.26953H15.706V9.58499" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.9658 8.26953V15.7313M10.3477 15.7312H13.6548" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+  )
+}
+
+export default TypeText

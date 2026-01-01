@@ -11,6 +11,8 @@ interface InputFieldProps extends React.InputHTMLAttributes<HTMLInputElement> {
   error?: boolean;
   disabled?: boolean;
   optional?: boolean;
+  value?: string | number;
+  classN?: string;
 }
 
 export default function InputField({
@@ -22,6 +24,8 @@ export default function InputField({
   disabled = false,
   optional = false,
   className = "",
+  value,
+  classN="",
   type = "text",
   ...props
 }: InputFieldProps) {
@@ -35,12 +39,12 @@ export default function InputField({
       {label && (
         <label
           className={`inline-flex items-center gap-0.5 text-sm font-medium font-['Host_Grotesk'] leading-4 ${
-            disabled ? "text-Text-disabled" : "text-Text-primary"
+            disabled ? "text-[var(--color-Text-disabled)]" : "text-[var(--color-Text-primary)]"
           }`}
         >
           {label}
           {optional && !disabled && (
-            <span className="text-Text-secondary text-xs font-normal">(optional)</span>
+            <span className="text-[var(--color-Text-secondary)] text-xs font-normal">(optional)</span>
           )}
         </label>
       )}
@@ -50,6 +54,7 @@ export default function InputField({
         className={`
           flex items-center justify-between gap-2 px-3 py-2 rounded-lg
           shadow-[0px_1px_2px_0px_rgba(9,15,13,0.10)]
+          flex-1 
           outline outline-1 outline-offset-[-1px]
           
           transition-all
@@ -67,9 +72,9 @@ export default function InputField({
           <span
             className={`w-6 h-6 flex items-center justify-center ${
               disabled
-                ? "text-Icon-disabled"
+                ? "text-[var(--color-Icon-disabled)]"
                 
-                : "text-Icon-secondary"
+                : "text-[var(--color-Icon-secondary)]"
             }`}
           >
             {leftIcon}
@@ -78,15 +83,19 @@ export default function InputField({
 
         {/* Input field */}
         <input
-          {...props}
+          
           type={inputType}
           disabled={disabled}
+          value={value}
           className={`
             flex-1 bg-transparent border-none outline-none
             text-base font-normal font-['Host_Grotesk'] leading-5
-            placeholder-[var(--color-Text-text-secondary)]
-            ${disabled ? "text-Text-disabled cursor-not-allowed" : "text-Text-primary"}
+            placeholder-[var(--color-Text-primary)]
+            
+            ${disabled ? "text-[var(--color-Text-disabled)] cursor-not-allowed" : "text-[var(--color-Text-primary)]"}
+            ${classN}
           `}
+          {...props}
         />
 
         {/* Right icon / password toggle */}
@@ -98,10 +107,10 @@ export default function InputField({
             disabled={disabled}
             className={`w-5 h-5 flex items-center justify-center transition-colors ${
               disabled
-                ? "text-Icon-disabled cursor-not-allowed"
+                ? "text-[var(--color-Icon-disabled)] cursor-not-allowed"
                 : error
                 ? "text-orange-500"
-                : "text-Icon-secondary hover:text-Icon-primary"
+                : "text-[var(--color-Icon-secondary)] hover:text-[var(--color-Icon-primary)]"
             }`}
           >
             {showPassword ? <Eye size={16} /> : <EyeOff size={16} />}
@@ -111,10 +120,10 @@ export default function InputField({
             <span
               className={`w-5 h-5 flex items-center justify-center ${
                 disabled
-                  ? "text-Icon-disabled"
+                  ? "text-[var(--color-Icon-disabled)]"
                   : error
                   ? "text-orange-500"
-                  : "text-Icon-secondary"
+                  : "text-[var(--color-Text-secondary)]"
               }`}
             >
               {rightIcon}
@@ -128,10 +137,10 @@ export default function InputField({
         <div
           className={`inline-flex items-center gap-1 text-sm leading-4 font-['Host_Grotesk'] ${
             disabled
-              ? "text-Text-disabled"
+              ? "text-[var(--color-Text-disabled)]"
               : error
               ? "text-orange-500"
-              : "text-Text-secondary"
+              : "text-[var(--color-Text-secondary)]"
           }`}
         >
           {helperText}

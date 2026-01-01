@@ -1,0 +1,98 @@
+[
+  {
+    "month": "Jan",
+    "segments": [
+      { "value": 40, "color": "bg-[#9971F0]", "borderColor": "border-[#804EEC]" },
+      { "value": 30, "color": "bg-[#79C9BD]", "borderColor": "border-[#58BBAC]" },
+      { "value": 30, "color": "bg-[#F3CE70]", "borderColor": "border-[#F0C24C]" }
+    ]
+  },
+  {
+    "month": "Feb",
+    "segments": [
+      { "value": 40, "color": "bg-[#9971F0]", "borderColor": "border-[#804EEC]" },
+      { "value": 20, "color": "bg-[#79C9BD]", "borderColor": "border-[#58BBAC]" },
+      { "value": 30, "color": "bg-[#F3CE70]", "borderColor": "border-[#F0C24C]" }
+    ]
+  },
+  {
+    "month": "Mar",
+    "segments": [
+      { "value": 20, "color": "bg-[#9971F0]", "borderColor": "border-[#804EEC]" },
+      { "value": 20, "color": "bg-[#79C9BD]", "borderColor": "border-[#58BBAC]" },
+      { "value": 30, "color": "bg-[#F3CE70]", "borderColor": "border-[#F0C24C]" }
+    ]
+  },
+  {
+    "month": "Apr",
+    "segments": [
+      { "value": 50, "color": "bg-[#9971F0]", "borderColor": "border-[#804EEC]" },
+      { "value": 25, "color": "bg-[#79C9BD]", "borderColor": "border-[#58BBAC]" },
+      { "value": 15, "color": "bg-[#F3CE70]", "borderColor": "border-[#F0C24C]" }
+    ]
+  },
+  {
+    "month": "May",
+    "segments": [
+      { "value": 25, "color": "bg-[#9971F0]", "borderColor": "border-[#804EEC]" },
+      { "value": 25, "color": "bg-[#79C9BD]", "borderColor": "border-[#58BBAC]" },
+      { "value": 26, "color": "bg-[#F3CE70]", "borderColor": "border-[#F0C24C]" }
+    ]
+  },
+  {
+    "month": "Jun",
+    "segments": [
+      { "value": 50, "color": "bg-[#9971F0]", "borderColor": "border-[#804EEC]" },
+      { "value": 17, "color": "bg-[#79C9BD]", "borderColor": "border-[#58BBAC]" },
+      { "value": 15, "color": "bg-[#F3CE70]", "borderColor": "border-[#F0C24C]" }
+    ]
+  },
+  {
+    "month": "Jul",
+    "segments": [
+      { "value": 25, "color": "bg-[#9971F0]", "borderColor": "border-[#804EEC]" },
+      { "value": 20, "color": "bg-[#79C9BD]", "borderColor": "border-[#58BBAC]" },
+      { "value": 35, "color": "bg-[#F3CE70]", "borderColor": "border-[#F0C24C]" }
+    ]
+  },
+  {
+    "month": "Aug",
+    "segments": [
+      { "value": 25, "color": "bg-[#9971F0]", "borderColor": "border-[#804EEC]" },
+      { "value": 45, "color": "bg-[#79C9BD]", "borderColor": "border-[#58BBAC]" },
+      { "value": 15, "color": "bg-[#F3CE70]", "borderColor": "border-[#F0C24C]" }
+    ]
+  },
+  {
+    "month": "Sep",
+    "segments": [
+      { "value": 50, "color": "bg-[#9971F0]", "borderColor": "border-[#804EEC]" },
+      { "value": 15, "color": "bg-[#79C9BD]", "borderColor": "border-[#58BBAC]" },
+      { "value": 10, "color": "bg-[#F3CE70]", "borderColor": "border-[#F0C24C]" }
+    ]
+  },
+  {
+    "month": "Oct",
+    "segments": [
+      { "value": 45, "color": "bg-[#9971F0]", "borderColor": "border-[#804EEC]" },
+      { "value": 20, "color": "bg-[#79C9BD]", "borderColor": "border-[#58BBAC]" },
+      { "value": 10, "color": "bg-[#F3CE70]", "borderColor": "border-[#F0C24C]" }
+    ]
+  },
+  {
+    "month": "Nov",
+    "segments": [
+      { "value": 20, "color": "bg-[#9971F0]", "borderColor": "border-[#804EEC]" },
+      { "value": 40, "color": "bg-[#79C9BD]", "borderColor": "border-[#58BBAC]" },
+      { "value": 30, "color": "bg-[#F3CE70]", "borderColor": "border-[#F0C24C]" }
+    ]
+  },
+  {
+    "month": "Dec",
+    "segments": [
+      { "value": 10, "color": "bg-[#9971F0]", "borderColor": "border-[#804EEC]" },
+      { "value": 20, "color": "bg-[#79C9BD]", "borderColor": "border-[#58BBAC]" },
+      { "value": 20, "color": "bg-[#F3CE70]", "borderColor": "border-[#F0C24C]" }
+    ]
+  }
+]

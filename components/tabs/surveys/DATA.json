@@ -1,0 +1,218 @@
+[
+  {
+    "Title": "UI Designer",
+    "Tags": {
+      "type": "Button",
+      "label": "Default category",
+      "variant": "secondary",
+      "size": "Small",
+      "className": "!mt-0"
+    },
+    "Status": {
+      "type": "Chip",
+      "label": "Collecting",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "className": "text-[#58BBAC]"
+    },
+    "Subscribe": 0,
+    "Viewed": 123,
+    "Creation": "Jan 20, 2025",
+    "Owner": {
+      "img": "/images/avat_1.png",
+      "name": "Tahsan Khan"
+    }
+  },
+  {
+    "Title": "UI Designer",
+    "Tags": {
+      "type": "Button",
+      "label": "Default category",
+      "variant": "secondary",
+      "size": "Small",
+      "className": "!mt-0"
+    },
+    "Status": {
+      "type": "Chip",
+      "label": "Collecting",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "className": "text-[#58BBAC]"
+    },
+    "Subscribe": 0,
+    "Viewed": 123,
+    "Creation": "Jan 20, 2025",
+    "Owner": {
+      "img": "/images/avat_1.png",
+      "name": "Tahsan Khan"
+    }
+  },
+  {
+    "Title": "UI Designer",
+    "Tags": {
+      "type": "Button",
+      "label": "Default category",
+      "variant": "secondary",
+      "size": "Small",
+      "className": "!mt-0"
+    },
+    "Status": {
+      "type": "Chip",
+      "label": "Collecting",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "className": "text-[#58BBAC]"
+    },
+    "Subscribe": 0,
+    "Viewed": 123,
+    "Creation": "Jan 20, 2025",
+    "Owner": {
+      "img": "/images/avat_1.png",
+      "name": "Tahsan Khan"
+    }
+  },
+  {
+    "Title": "UI Designer",
+    "Tags": {
+      "type": "Button",
+      "label": "Default category",
+      "variant": "secondary",
+      "size": "Small",
+      "className": "!mt-0"
+    },
+    "Status": {
+      "type": "Chip",
+      "label": "Collecting",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "className": "text-[#58BBAC]"
+    },
+    "Subscribe": 0,
+    "Viewed": 123,
+    "Creation": "Jan 20, 2025",
+    "Owner": {
+      "img": "/images/avat_1.png",
+      "name": "Tahsan Khan"
+    }
+  },
+  {
+    "Title": "UI Designer",
+    "Tags": {
+      "type": "Button",
+      "label": "Default category",
+      "variant": "secondary",
+      "size": "Small",
+      "className": "!mt-0"
+    },
+    "Status": {
+      "type": "Chip",
+      "label": "Collecting",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "className": "text-[#58BBAC]"
+    },
+    "Subscribe": 0,
+    "Viewed": 123,
+    "Creation": "Jan 20, 2025",
+    "Owner": {
+      "img": "/images/avat_1.png",
+      "name": "Tahsan Khan"
+    }
+  },
+  {
+    "Title": "UI Designer",
+    "Tags": {
+      "type": "Button",
+      "label": "Default category",
+      "variant": "secondary",
+      "size": "Small",
+      "className": "!mt-0"
+    },
+    "Status": {
+      "type": "Chip",
+      "label": "Collecting",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "className": "text-[#58BBAC]"
+    },
+    "Subscribe": 0,
+    "Viewed": 123,
+    "Creation": "Jan 20, 2025",
+    "Owner": {
+      "img": "/images/avat_1.png",
+      "name": "Tahsan Khan"
+    }
+  },
+  {
+    "Title": "UI Designer",
+    "Tags": {
+      "type": "Button",
+      "label": "Default category",
+      "variant": "secondary",
+      "size": "Small",
+      "className": "!mt-0"
+    },
+    "Status": {
+      "type": "Chip",
+      "label": "Collecting",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "className": "text-[#58BBAC]"
+    },
+    "Subscribe": 0,
+    "Viewed": 123,
+    "Creation": "Jan 20, 2025",
+    "Owner": {
+      "img": "/images/avat_1.png",
+      "name": "Tahsan Khan"
+    }
+  },
+  {
+    "Title": "UI Designer",
+    "Tags": {
+      "type": "Button",
+      "label": "Default category",
+      "variant": "secondary",
+      "size": "Small",
+      "className": "!mt-0"
+    },
+    "Status": {
+      "type": "Chip",
+      "label": "Collecting",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "className": "text-[#58BBAC]"
+    },
+    "Subscribe": 0,
+    "Viewed": 123,
+    "Creation": "Jan 20, 2025",
+    "Owner": {
+      "img": "/images/avat_1.png",
+      "name": "Tahsan Khan"
+    }
+  },
+  {
+    "Title": "UI Designer",
+    "Tags": {
+      "type": "Button",
+      "label": "Default category",
+      "variant": "secondary",
+      "size": "Small",
+      "className": "!mt-0"
+    },
+    "Status": {
+      "type": "Chip",
+      "label": "Collecting",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "className": "text-[#58BBAC]"
+    },
+    "Subscribe": 0,
+    "Viewed": 123,
+    "Creation": "Jan 20, 2025",
+    "Owner": {
+      "img": "/images/avat_1.png",
+      "name": "Tahsan Khan"
+    }
+  }
+]

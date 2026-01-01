@@ -1,0 +1,132 @@
+[
+  {
+    "Title": "New Signup",
+    "Count": 45,
+    "ViewTime": "Jan 29, 2025",
+    "Department": "Default Category",
+    "Percentage": 50,
+    "Status": {
+      "label": "Enrolling",
+      "bgColor": "bg-[var(--color-Badge-orange)]",
+      "borderColor": "border-[#DC6803]",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "Title": "New Signup",
+    "Count": 45,
+    "ViewTime": "Jan 28, 2025",
+    "Department": "Default Category",
+    "Percentage": 50,
+    "Status": {
+      "label": "Enrolling",
+      "bgColor": "bg-[var(--color-Badge-orange)]",
+      "borderColor": "border-[#DC6803]",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "Title": "New Signup",
+    "Count": 45,
+    "ViewTime": "Jan 27, 2025",
+    "Department": "Default Category",
+    "Percentage": 50,
+    "Status": {
+      "label": "Enrolling",
+      "bgColor": "bg-[var(--color-Badge-orange)]",
+      "borderColor": "border-[#DC6803]",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "Title": "New Signup",
+    "Count": 45,
+    "ViewTime": "Jan 26, 2025",
+    "Department": "Default Category",
+    "Percentage": 50,
+    "Status": {
+      "label": "Enrolling",
+      "bgColor": "bg-[var(--color-Badge-orange)]",
+      "borderColor": "border-[#DC6803]",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "Title": "New Signup",
+    "Count": 45,
+    "ViewTime": "Jan 25, 2025",
+    "Department": "Default Category",
+    "Percentage": 50,
+    "Status": {
+      "label": "Enrolling",
+      "bgColor": "bg-[var(--color-Badge-orange)]",
+      "borderColor": "border-[#DC6803]",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "Title": "New Signup",
+    "Count": 45,
+    "ViewTime": "Jan 24, 2025",
+    "Department": "Default Category",
+    "Percentage": 50,
+    "Status": {
+      "label": "Enrolling",
+      "bgColor": "bg-[var(--color-Badge-orange)]",
+      "borderColor": "border-[#DC6803]",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "Title": "New Signup",
+    "Count": 45,
+    "ViewTime": "Jan 23, 2025",
+    "Department": "Default Category",
+    "Percentage": 50,
+    "Status": {
+      "label": "Enrolling",
+      "bgColor": "bg-[var(--color-Badge-orange)]",
+      "borderColor": "border-[#DC6803]",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "Title": "New Signup",
+    "Count": 45,
+    "ViewTime": "Jan 22, 2025",
+    "Department": "Default Category",
+    "Percentage": 50,
+    "Status": {
+      "label": "Enrolling",
+      "bgColor": "bg-[var(--color-Badge-orange)]",
+      "borderColor": "border-[#DC6803]",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "Title": "New Signup",
+    "Count": 45,
+    "ViewTime": "Jan 21, 2025",
+    "Department": "Default Category",
+    "Percentage": 50,
+    "Status": {
+      "label": "Enrolling",
+      "bgColor": "bg-[var(--color-Badge-orange)]",
+      "borderColor": "border-[#DC6803]",
+      "textColor": "#ffffff"
+    }
+  },
+  {
+    "Title": "New Signup",
+    "Count": 45,
+    "ViewTime": "Jan 20, 2025",
+    "Department": "Default Category",
+    "Percentage": 50,
+    "Status": {
+      "label": "Enrolling",
+      "bgColor": "bg-[var(--color-Badge-orange)]",
+      "borderColor": "border-[#DC6803]",
+      "textColor": "#ffffff"
+    }
+  }
+]

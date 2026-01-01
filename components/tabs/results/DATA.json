@@ -1,0 +1,216 @@
+[
+  {
+    "sun": {
+      "img": "/images/avat_1.png",
+      "name": "John Doe"
+    },
+    "total": {
+      "type": "Chip",
+      "label": "16.7%",
+      "bgColor": "bg-[var(--color-Badge-orange-shade)]",
+      "borderColor": "",
+      "textColor": "#DC6803",
+      "className": ""
+    },
+    "score": {
+      "type": "ScoreOutput",
+      "label": "50% (1/2)",
+      "progressValue": 50,
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "Time": "00:51",
+    "analysis": {
+      "type": "ProgressBars",
+      "level": 100
+    },
+    "startDate": "20%",
+    "generic": {
+      "type": "Chip",
+      "label": "0% (0/2)",
+      "bgColor": "bg-[var(--color-Background-bg-secondary)]",
+      "borderColor": "border border-[var(--color-Badge-Pink-border)]",
+      "textColor": "#FF75E5",
+      "className": ""
+    }
+  },
+  {
+  
+    "sun": {
+      "img": "/images/avat_1.png",
+      "name": "John Doe"
+    },
+    "total": {
+      "type": "Chip",
+      "label": "16.7%",
+      "bgColor": "bg-[var(--color-Badge-orange-shade)]",
+      "borderColor": "",
+      "textColor": "#DC6803",
+      "className": ""
+    },
+    "score": {
+      "type": "ScoreOutput",
+      "label": "50% (1/2)",
+      "progressValue": 50,
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "Time": "00:52",
+    "analysis": {
+      "type": "ProgressBars",
+      "level": 100
+    },
+    "startDate": "20%",
+    "generic": {
+      "type": "Chip",
+      "label": "0% (0/2)",
+      "bgColor": "bg-[var(--color-Background-bg-secondary)]",
+      "borderColor": "border border-[var(--color-Badge-Pink-border)]",
+      "textColor": "#FF75E5",
+      "className": ""
+    }
+  },
+  {
+  
+    "sun": {
+      "img": "/images/avat_1.png",
+      "name": "John Doe"
+    },
+    "total": {
+      "type": "Chip",
+      "label": "16.7%",
+      "bgColor": "bg-[var(--color-Badge-orange-shade)]",
+      "borderColor": "",
+      "textColor": "#DC6803",
+      "className": ""
+    },
+    "score": {
+      "type": "ScoreOutput",
+      "label": "50% (1/2)",
+      "progressValue": 50,
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "Time": "00:53",
+    "analysis": {
+      "type": "ProgressBars",
+      "level": 100
+    },
+    "startDate": "20%",
+    "generic": {
+      "type": "Chip",
+      "label": "0% (0/2)",
+      "bgColor": "bg-[var(--color-Background-bg-secondary)]",
+      "borderColor": "border border-[var(--color-Badge-Pink-border)]",
+      "textColor": "#FF75E5",
+      "className": ""
+    }
+  },
+  {
+  
+    "sun": {
+      "img": "/images/avat_1.png",
+      "name": "John Doe"
+    },
+    "total": {
+      "type": "Chip",
+      "label": "16.7%",
+      "bgColor": "bg-[var(--color-Badge-orange-shade)]",
+      "borderColor": "",
+      "textColor": "#DC6803",
+      "className": ""
+    },
+    "score": {
+      "type": "ScoreOutput",
+      "label": "50% (1/2)",
+      "progressValue": 50,
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "Time": "00:54",
+    "analysis": {
+      "type": "ProgressBars",
+      "level": 100
+    },
+    "startDate": "20%",
+    "generic": {
+      "type": "Chip",
+      "label": "0% (0/2)",
+      "bgColor": "bg-[var(--color-Background-bg-secondary)]",
+      "borderColor": "border border-[var(--color-Badge-Pink-border)]",
+      "textColor": "#FF75E5",
+      "className": ""
+    }
+  },
+  {
+  
+    "sun": {
+      "img": "/images/avat_1.png",
+      "name": "John Doe"
+    },
+    "total": {
+      "type": "Chip",
+      "label": "16.7%",
+      "bgColor": "bg-[var(--color-Badge-orange-shade)]",
+      "borderColor": "",
+      "textColor": "#DC6803",
+      "className": ""
+    },
+    "score": {
+      "type": "ScoreOutput",
+      "label": "50% (1/2)",
+      "progressValue": 50,
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "Time": "00:55",
+    "analysis": {
+      "type": "ProgressBars",
+      "level": 100
+    },
+    "startDate": "20%",
+    "generic": {
+      "type": "Chip",
+      "label": "0% (0/2)",
+      "bgColor": "bg-[var(--color-Background-bg-secondary)]",
+      "borderColor": "border border-[var(--color-Badge-Pink-border)]",
+      "textColor": "#FF75E5",
+      "className": ""
+    }
+  },{
+  
+    "sun": {
+      "img": "/images/avat_1.png",
+      "name": "John Doe"
+    },
+    "total": {
+      "type": "Chip",
+      "label": "16.7%",
+      "bgColor": "bg-[var(--color-Badge-orange-shade)]",
+      "borderColor": "",
+      "textColor": "#DC6803",
+      "className": ""
+    },
+    "score": {
+      "type": "ScoreOutput",
+      "label": "50% (1/2)",
+      "progressValue": 50,
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "Time": "00:56",
+    "analysis": {
+      "type": "ProgressBars",
+      "level": 100
+    },
+    "startDate": "20%",
+    "generic": {
+      "type": "Chip",
+      "label": "0% (0/2)",
+      "bgColor": "bg-[var(--color-Background-bg-secondary)]",
+      "borderColor": "border border-[var(--color-Badge-Pink-border)]",
+      "textColor": "#FF75E5",
+      "className": ""
+    }
+  }
+]

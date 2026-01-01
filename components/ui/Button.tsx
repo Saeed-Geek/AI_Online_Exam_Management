@@ -5,19 +5,19 @@ import React from "react";
 
 export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: "primary" | "secondary";
-  size?: "sm" |  "lg";
+  size?: "Small" | "Medium" | "Large";
   disabled?: boolean;
   icon?: React.ReactNode;
   leftIcon?: React.ReactNode;
   rightIcon?: React.ReactNode;
-  label: string;
+  label?: string;
   href?:string
 }
 
 export default function Button({
   children,
   variant = "primary",
-  size = "lg",
+  size='Medium',
   icon,
   disabled = false,
   leftIcon,
@@ -28,15 +28,19 @@ export default function Button({
   ...props
 }: ButtonProps) {
   const base =
-    "inline-flex items-center justify-center mt-[24px] w-full overflow-hidden rounded-lg font-medium transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-60 disabled:cursor-not-allowed gap-[8px] cursor-pointer ";
+    "inline-flex items-center justify-center mt-[24px] w-full overflow-hidden rounded-lg font-medium transition-all  disabled:opacity-60 disabled:cursor-not-allowed gap-[8px] cursor-pointer ";
 
   const variants = {
     primary: "bg-gradient-to-b from-[#976FEE] to-[#804EEC] hover:bg-[var(--color-primary-hover)] button-button text-white outline outline-1 outline-offset-[-1px] outline-white/32 shadow-[0px_0px_0px_1px_rgba(108,47,236,1.00)]",
-    secondary: "bg-[var(--color-Background-bg-secondary)] text-black border border-[var(--color-Border-border-primary)] hover:bg-[var(--color-border)]/30 button-button-s",
+    secondary: "bg-[var(--color-Background-bg-secondary)] text-[var(--color-Text-primary)] border border-[var(--color-Border-border-primary)] hover:bg-[var(--color-border)]/30 button-button-s",
   
   };
 
-  const sizes = "px-[12px] py-[8px] text-lg"
+   const sizeClasses = {
+    Small: "px-3 py-2 text-sm gap-2",
+    Medium: "px-4 py-3 text-base gap-2",
+    Large: "px-5 py-4 text-lg gap-3"
+  };
  
   const content  = (
     <>
@@ -46,7 +50,7 @@ export default function Button({
         </span>
       )}
 
-      <span className="line-clamp-1">{label}</span>
+      <span className="">{label}</span>
 
       {rightIcon && (
         <span className=" relative overflow-hidden flex items-center justify-center">
@@ -66,7 +70,7 @@ export default function Button({
           href={href}
           target="_blank"
           rel="noopener noreferrer"
-          className={`${base} ${variants[variant]} ${sizes} ${className}`}
+          className={`${base} ${variants[variant]} ${sizeClasses[size]} ${className}`}
         >
           {content}
         </a>
@@ -77,7 +81,7 @@ export default function Button({
     return (
       <Link
         href={href}
-        className={`${base} ${variants[variant]} ${sizes} ${className}`}
+        className={`${base} ${variants[variant]} ${sizeClasses[size]} ${className}`}
       >
         {content}
       </Link>
@@ -85,8 +89,9 @@ export default function Button({
   }
   return (
     <button type="submit"
-      className={`${base} ${variants[variant]} ${sizes} ${className}`}
+      className={`${base} ${variants[variant]} ${sizeClasses[size]} ${className}`}
       disabled={disabled}
+      
       {...props}
     >
      {content}

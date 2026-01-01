@@ -1,5 +1,7 @@
 @import "tailwindcss";
-
+*{
+  box-sizing: border-box;
+}
 :root {
   /* Text */
   --color-Text-primary: #000000;
@@ -20,7 +22,7 @@
   --color-Border-border-primary: #dcdee4;
   --color-Border-border-secondary: #cacdd6;
   --color-Border-border-disabled: #dcdee4;
-  --color-Border-border-color: #9971f0;
+  --color-Border-border-pink: #9971f0;
   --color-Border-border-focused: #d9caf9;
   /* Button */
   --color-Button-primary: #9971f0;
@@ -55,6 +57,17 @@
   --color-Badge-Pink-border: #ffc8f5;
   --color-Badge-black: #000000;
   --color-Badge-black-shade: #f4f6f9;
+  --color-Circle-on:#E0D1FF;
+  --color-Circle-off:#FFFFFF;
+  --color-Background-gradient-on: #E0D1FF;
+  --color-Background-gradient-tw:  #FFFFFF;
+  --color-Violet-light-gradient:#E0D1FF;
+  --color-Violet-white-gradient: #FFFFFF;
+  --color-radial-gradient: radial-gradient(ellipse 53.85% 53.85% at 50% 41.88%, var(--Border-border-primary, #DCDEE4) 17%, rgba(44, 42, 42, 0) 62%);
+   --color-shadow: 
+    0px 4px 4px 0px rgba(240, 237, 246, 1),
+    2px 0px 2px 0px rgba(242, 237, 253, 1),
+   -2px 0px 2px 0px rgba(242, 237, 253, 1);
 }
 .dark {
   /* Text */
@@ -76,7 +89,7 @@
   --color-Border-border-primary: #2c3141;
   --color-Border-border-secondary: #33394a;
   --color-Border-border-disabled: #ffffff0d;
-  --color-Border-border-color: #9971f0;
+  --color-Border-border-pink: #9971f0;
   --color-Border-border-focused: #ffffff33;
   /* Button */
   --color-Button-primary: #9971f0;
@@ -111,6 +124,17 @@
   --color-Badge-Pink-border: #db5ec4;
   --color-Badge-black: #000000;
   --color-Badge-black-shade: #942f81;
+  --color-Circle-on:#40394D;
+  --color-Circle-off:#27222D;
+  --color-Background-gradient-on:#342B42;
+  --color-Background-gradient-tw:#211f24;
+  --color-Violet-light-gradient:#342B42;
+  --color-Violet-white-gradient: #211F24;
+  --color-radial-gradient: radial-gradient(ellipse 53.85% 53.85% at 50% 41.88%, var(--Border-border-primary, #2C3141) 17%, rgba(44, 42, 42, 0) 62%);
+  --color-shadow:
+    0px 4px 4px 0px rgba(44, 49, 65, 1),
+    2px 0px 2px 0px rgba(44, 49, 65, 1),
+   -2px 0px 2px 0px rgba(44, 49, 65, 1);
 }
 
 @layer components {

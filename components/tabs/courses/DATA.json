@@ -1,0 +1,50 @@
+[
+     {
+        "name":"Power BI",
+        "bg":"bg-[#804EEC]",
+        "gra":"bg-[#683FC0]",
+        "color":"#804EEC",
+        "b":"#CFD1D3",
+        "shape":"shapeStar"
+    },
+      {
+        "name":"TOEFL Test Preparation",
+        "bg":"bg-[#F0C24C]",
+        "gra":"bg-[#6B5620]",
+        "color":"#F0C24C",
+        "b":"#0D0D12",
+        "shape":"toeflshape"
+    },
+      {
+        "name":"GMAT Preparation Course",
+        "bg":"bg-[#66A2CF]",
+        "gra":"bg-[#3A729D]",
+        "color":"#66A2CF",
+        "b":"#CFD1D3",
+        "shape":"xshape"
+    },
+      {
+        "name":"GRE Test Prep",
+        "bg":"bg-[#FF75E5]",
+        "gra":"bg-[#942F81]",
+        "color":"#FF75E5",
+        "b":"#CFD1D3",
+        "shape":"pyramisix"
+    },
+      {
+        "name":"NCLEX-RN Exam Prep",
+        "bg":"bg-[#DC6803]",
+        "gra":"bg-[#843E02]",
+        "color":"#DC6803",
+        "b":"#CFD1D3",
+        "shape":"loashap"
+    },
+      {
+        "name":"Certified Ethical Hacker (CEH) Training",
+        "bg":"bg-[#58BBAC]",
+        "gra":"bg-[#234B45]",
+        "color":"#58BBAC",
+        "b":"#CFD1D3",
+        "shape":"loax"
+    }
+]

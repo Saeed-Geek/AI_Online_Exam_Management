@@ -1,0 +1,242 @@
+[
+  {
+    "No": "01",
+    "Name": {
+      "image": "/images/avat_1.png",
+      "fullName": "Tahsan Khan"
+    },
+    "Points": {
+      "scoreText": "53/100",
+      "progress": {
+        "type": "bar",
+        "value": 50
+      },
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "LogonTime": "11:54 AM",
+    "CreationDate": "Jan 24, 2025",
+    "Department": "Examination Management Department",
+    "Status": {
+      "label": "Completed",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "textColor": "#58BBAC"
+    }
+  },
+  {
+    "No": "02",
+    "Name": {
+      "image": "/images/avat_1.png",
+      "fullName": "Tahsan Khan"
+    },
+    "Points": {
+      "scoreText": "53/100",
+      "progress": {
+        "type": "bar",
+        "value": 50
+      },
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "LogonTime": "11:54 AM",
+    "CreationDate": "Jan 24, 2025",
+    "Department": "Examination Management Department",
+    "Status": {
+      "label": "Completed",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "textColor": "#58BBAC"
+    }
+  },
+  {
+    "No": "03",
+    "Name": {
+      "image": "/images/avat_1.png",
+      "fullName": "Tahsan Khan"
+    },
+    "Points": {
+      "scoreText": "53/100",
+      "progress": {
+        "type": "bar",
+        "value": 50
+      },
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "LogonTime": "11:54 AM",
+    "CreationDate": "Jan 24, 2025",
+    "Department": "Examination Management Department",
+    "Status": {
+      "label": "Completed",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "textColor": "#58BBAC"
+    }
+  },
+  {
+    "No": "04",
+    "Name": {
+      "image": "/images/avat_1.png",
+      "fullName": "Tahsan Khan"
+    },
+    "Points": {
+      "scoreText": "53/100",
+      "progress": {
+        "type": "bar",
+        "value": 50
+      },
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "LogonTime": "11:54 AM",
+    "CreationDate": "Jan 24, 2025",
+    "Department": "Examination Management Department",
+    "Status": {
+      "label": "Completed",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "textColor": "#58BBAC"
+    }
+  },
+  {
+    "No": "05",
+    "Name": {
+      "image": "/images/avat_1.png",
+      "fullName": "Tahsan Khan"
+    },
+    "Points": {
+      "scoreText": "53/100",
+      "progress": {
+        "type": "bar",
+        "value": 50
+      },
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "LogonTime": "11:54 AM",
+    "CreationDate": "Jan 24, 2025",
+    "Department": "Examination Management Department",
+    "Status": {
+      "label": "Completed",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "textColor": "#58BBAC"
+    }
+  },
+  {
+    "No": "06",
+    "Name": {
+      "image": "/images/avat_1.png",
+      "fullName": "Tahsan Khan"
+    },
+    "Points": {
+      "scoreText": "53/100",
+      "progress": {
+        "type": "bar",
+        "value": 50
+      },
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "LogonTime": "11:54 AM",
+    "CreationDate": "Jan 24, 2025",
+    "Department": "Examination Management Department",
+    "Status": {
+      "label": "Completed",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "textColor": "#58BBAC"
+    }
+  },
+  {
+    "No": "07",
+    "Name": {
+      "image": "/images/avat_1.png",
+      "fullName": "Tahsan Khan"
+    },
+    "Points": {
+      "scoreText": "53/100",
+      "progress": {
+        "type": "bar",
+        "value": 50
+      },
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "LogonTime": "11:54 AM",
+    "CreationDate": "Jan 24, 2025",
+    "Department": "Examination Management Department",
+    "Status": {
+      "label": "Completed",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "textColor": "#58BBAC"
+    }
+  },
+  {
+    "No": "08",
+    "Name": {
+      "image": "/images/avat_1.png",
+      "fullName": "Tahsan Khan"
+    },
+    "Points": {
+      "scoreText": "53/100",
+      "progress": {
+        "type": "bar",
+        "value": 50
+      },
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "LogonTime": "11:54 AM",
+    "CreationDate": "Jan 24, 2025",
+    "Department": "Examination Management Department",
+    "Status": {
+      "label": "Completed",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "textColor": "#58BBAC"
+    }
+  },
+  {
+    "No": "09",
+    "Name": {
+      "image": "/images/avat_1.png",
+      "fullName": "Tahsan Khan"
+    },
+    "Points": {
+      "scoreText": "53/100",
+      "progress": {
+        "type": "bar",
+        "value": 50
+      },
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "LogonTime": "11:54 AM",
+    "CreationDate": "Jan 24, 2025",
+    "Department": "Examination Management Department",
+    "Status": {
+      "label": "Completed",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "textColor": "#58BBAC"
+    }
+  },
+  {
+    "No": "10",
+    "Name": {
+      "image": "/images/avat_1.png",
+      "fullName": "Tahsan Khan"
+    },
+    "Points": {
+      "scoreText": "53/100",
+      "progress": {
+        "type": "bar",
+        "value": 50
+      },
+      "variant": "secondary",
+      "className": "!mt-0"
+    },
+    "LogonTime": "11:54 AM",
+    "CreationDate": "Jan 24, 2025",
+    "Department": "Examination Management Department",
+    "Status": {
+      "label": "Completed",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "textColor": "#58BBAC"
+    }
+  }
+]

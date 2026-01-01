@@ -1,0 +1,31 @@
+[{
+  "name": {
+    "img": "http://localhost:3000/images/avat_1.png",
+    "name": "Tahsan Khan"
+  },
+  "desc": "A comprehensive online examination system designed for educational institutions and professional organizations.",
+  "level": {
+    "type": "Level",
+    "value": "53/100",
+    "progress": 53
+  },
+  "date": "Jan 20, 2025",
+  "examStatus": {
+    "type": "Chip",
+    "label": "Completed",
+    "bgColor": "bg-[var(--color-Badge-success-shade)]",
+    "borderColor": "",
+    "textColor": "#58BBAC",
+    "className": ""
+  },
+  "category": "Default",
+  "status": {
+    "type": "Chip",
+    "label": "Advancing",
+    "bgColor": "bg-[var(--color-Badge-Pink)]",
+    "borderColor": "border border-[#FF75E5]",
+    "textColor": "#FFFFFF",
+    "className": ""
+  }
+}
+]

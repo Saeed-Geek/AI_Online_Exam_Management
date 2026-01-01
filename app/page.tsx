@@ -6,6 +6,6 @@ export default function Page() {
   
 
 
-    redirect('/login')
+    redirect('/dashboard');
   
 }

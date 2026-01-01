@@ -1,0 +1,179 @@
+[
+  {
+    "no": "#6437738451",
+    "sun": {
+      "img": "images/avat_1.png",
+      "name": "Tahsan Khan"
+    },
+    "cen": {
+      "type": "Chip",
+      "label": "Scholarship",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "textColor": "",
+      "className": "border-none text-[#58BBAC] !px-3 !py-1"
+    },
+    "ceTyp": "University",
+    "semail": "tahsankhan@gmail.com",
+    "isDate": "Jan 24, 2025"
+  },
+  {
+    "no": "#6437738452",
+    "sun": {
+      "img": "images/avat_1.png",
+      "name": "Tahsan Khan"
+    },
+    "cen": {
+      "type": "Chip",
+      "label": "Scholarship",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "textColor": "",
+      "className": "border-none text-[#58BBAC] !px-3 !py-1"
+    },
+    "ceTyp": "University",
+    "semail": "tahsankhan@gmail.com",
+    "isDate": "Jan 24, 2025"
+  },
+  {
+    "no": "#6437738453",
+    "sun": {
+      "img": "images/avat_1.png",
+      "name": "Tahsan Khan"
+    },
+    "cen": {
+      "type": "Chip",
+      "label": "Scholarship",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "textColor": "",
+      "className": "border-none text-[#58BBAC] !px-3 !py-1"
+    },
+    "ceTyp": "University",
+    "semail": "tahsankhan@gmail.com",
+    "isDate": "Jan 24, 2025"
+  },
+  {
+    "no": "#6437738454",
+    "sun": {
+      "img": "images/avat_1.png",
+      "name": "Tahsan Khan"
+    },
+    "cen": {
+      "type": "Chip",
+      "label": "Scholarship",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "textColor": "",
+      "className": "border-none text-[#58BBAC] !px-3 !py-1"
+    },
+    "ceTyp": "University",
+    "semail": "tahsankhan@gmail.com",
+    "isDate": "Jan 24, 2025"
+  },
+  {
+    "no": "#6437738455",
+    "sun": {
+      "img": "images/avat_1.png",
+      "name": "Tahsan Khan"
+    },
+    "cen": {
+      "type": "Chip",
+      "label": "Scholarship",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "textColor": "",
+      "className": "border-none text-[#58BBAC] !px-3 !py-1"
+    },
+    "ceTyp": "University",
+    "semail": "tahsankhan@gmail.com",
+    "isDate": "Jan 24, 2025"
+  },
+    {
+    "no": "#6437738456",
+    "sun": {
+      "img": "images/avat_1.png",
+      "name": "Tahsan Khan"
+    },
+    "cen": {
+      "type": "Chip",
+      "label": "Scholarship",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "textColor": "",
+      "className": "border-none text-[#58BBAC] !px-3 !py-1"
+    },
+    "ceTyp": "University",
+    "semail": "tahsankhan@gmail.com",
+    "isDate": "Jan 24, 2025"
+  },
+    {
+    "no": "#6437738457",
+    "sun": {
+      "img": "images/avat_1.png",
+      "name": "Tahsan Khan"
+    },
+    "cen": {
+      "type": "Chip",
+      "label": "Scholarship",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "textColor": "",
+      "className": "border-none text-[#58BBAC] !px-3 !py-1"
+    },
+    "ceTyp": "University",
+    "semail": "tahsankhan@gmail.com",
+    "isDate": "Jan 24, 2025"
+  },  {
+    "no": "#6437738458",
+    "sun": {
+      "img": "images/avat_1.png",
+      "name": "Tahsan Khan"
+    },
+    "cen": {
+      "type": "Chip",
+      "label": "Scholarship",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "textColor": "",
+      "className": "border-none text-[#58BBAC] !px-3 !py-1"
+    },
+    "ceTyp": "University",
+    "semail": "tahsankhan@gmail.com",
+    "isDate": "Jan 24, 2025"
+  },  {
+    "no": "#6437738459",
+    "sun": {
+      "img": "images/avat_1.png",
+      "name": "Tahsan Khan"
+    },
+    "cen": {
+      "type": "Chip",
+      "label": "Scholarship",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "textColor": "",
+      "className": "border-none text-[#58BBAC] !px-3 !py-1"
+    },
+    "ceTyp": "University",
+    "semail": "tahsankhan@gmail.com",
+    "isDate": "Jan 24, 2025"
+  },  {
+    "no": "#6437738410",
+    "sun": {
+      "img": "images/avat_1.png",
+      "name": "Tahsan Khan"
+    },
+    "cen": {
+      "type": "Chip",
+      "label": "Scholarship",
+      "bgColor": "bg-[var(--color-Badge-success-shade)]",
+      "borderColor": "",
+      "textColor": "",
+      "className": "border-none text-[#58BBAC] !px-3 !py-1"
+    },
+    "ceTyp": "University",
+    "semail": "tahsankhan@gmail.com",
+    "isDate": "Jan 24, 2025"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "no": 1,
+    "file": {
+      "name": "How-to-create-a-course.pdf",
+      "type": "Text Document",
+      "size": "0.39MB"
+    },
+    "uploadedAt": {
+      "date": "Jan 20, 2025",
+      "time": "10:32 AM",
+      "timestamp": "2025-01-20T10:32:00"
+    },
+    "category": "All courseware"
+  },
+  {
+    "no": 2,
+    "file": {
+      "name": "How-to-upload-download-courseware",
+      "type": "Text Document",
+      "size": "0.39MB"
+    },
+    "uploadedAt": {
+      "date": "Jan 20, 2025",
+      "time": "10:32 AM",
+      "timestamp": "2025-01-20T10:32:00"
+    },
+    "category": "All courseware"
+  },
+  {
+    "no": 3,
+    "file": {
+      "name": "How-to-add-a-quizz-to-a-course.pdf",
+      "type": "Text Document",
+      "size": "0.39MB"
+    },
+    "uploadedAt": {
+      "date": "Jan 20, 2025",
+      "time": "10:32 AM",
+      "timestamp": "2025-01-20T10:32:00"
+    },
+    "category": "All courseware"
+  },
+  {
+    "no": 4,
+    "file": {
+      "name": "How-to-view-learning-records.pdf",
+      "type": "Text Document",
+      "size": "0.39MB"
+    },
+    "uploadedAt": {
+      "date": "Jan 20, 2025",
+      "time": "10:32 AM",
+      "timestamp": "2025-01-20T10:32:00"
+    },
+    "category": "All courseware"
+  },
+  {
+    "no": 5,
+    "file": {
+      "name": "How-to-view-course-statistical-analys",
+      "type": "Text Document",
+      "size": "0.39MB"
+    },
+    "uploadedAt": {
+      "date": "Jan 20, 2025",
+      "time": "10:32 AM",
+      "timestamp": "2025-01-20T10:32:00"
+    },
+    "category": "All courseware"
+  },
+  {
+    "no": 6,
+    "file": {
+      "name": "Benefit-of-online-lms.pdf",
+      "type": "Text Document",
+      "size": "0.39MB"
+    },
+    "uploadedAt": {
+      "date": "Jan 20, 2025",
+      "time": "10:32 AM",
+      "timestamp": "2025-01-20T10:32:00"
+    },
+    "category": "All courseware"
+  },
+  {
+    "no": 7,
+    "file": {
+      "name": "Whats-onlineexammaker-lms.pdf",
+      "type": "Text Document",
+      "size": "0.39MB"
+    },
+    "uploadedAt": {
+      "date": "Jan 20, 2025",
+      "time": "10:32 AM",
+      "timestamp": "2025-01-20T10:32:00"
+    },
+    "category": "All courseware"
+  },
+  {
+    "no": 8,
+    "file": {
+      "name": "How-to-upload-download-courseware",
+      "type": "Text Document",
+      "size": "0.39MB"
+    },
+    "uploadedAt": {
+      "date": "Jan 20, 2025",
+      "time": "10:32 AM",
+      "timestamp": "2025-01-20T10:32:00"
+    },
+    "category": "All courseware"
+  },
+  {
+    "no": 9,
+    "file": {
+      "name": "How-to-view-course-statistical-analys",
+      "type": "Text Document",
+      "size": "0.39MB"
+    },
+    "uploadedAt": {
+      "date": "Jan 20, 2025",
+      "time": "10:32 AM",
+      "timestamp": "2025-01-20T10:32:00"
+    },
+    "category": "All courseware"
+  },
+  {
+    "no": 10,
+    "file": {
+      "name": "Benefit-of-online-lms.pdf",
+      "type": "Text Document",
+      "size": "0.39MB"
+    },
+    "uploadedAt": {
+      "date": "Jan 20, 2025",
+      "time": "10:32 AM",
+      "timestamp": "2025-01-20T10:32:00"
+    },
+    "category": "All courseware"
+  }
+]

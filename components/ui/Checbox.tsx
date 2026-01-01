@@ -23,7 +23,7 @@ export default function Checkbox({
       `}
     >
       {/* Wrapper for checkbox visuals */}
-      <span className="relative flex items-center justify-center w-3 h-3">
+      <span className={`relative flex items-center justify-center w-3 h-3 ${className}`}>
         
        {/* Input */}
   <input
